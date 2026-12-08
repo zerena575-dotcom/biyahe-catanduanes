@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "256746942541",
+    "project_id": "biyahe-catanduanes",
+    "storage_bucket": "biyahe-catanduanes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256746942541:android:59be724af6bc9c62f26c04",
+        "android_client_info": {
+          "package_name": "com.example.biyahe_catanduanes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjfC1WAaLsJXuJr0_0xJ2CGa2uta6BIh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
